@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muhammad Moiz Naqi — AI Agent & Voice QA Portfolio</title>
+<meta name="description" content="QA & test automation specialist for AI chatbots and voice agents — WhatsApp, Messenger, and Telnyx-based voice pipelines.">
+<style>
+  :root {
+    --bg: #0B1120;
+    --card: #111A2E;
+    --card2: #0F1830;
+    --border: #1E2B46;
+    --border2: #22304A;
+    --text: #E7ECF5;
+    --muted: #8C9AB3;
+    --muted2: #67748C;
+    --accent: #2DD4BF;
+    --red: #EF4444;
+    --amber: #F0B429;
+    --gray: #334155;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Inter', system-ui, -apple-system, Segoe UI, sans-serif;
+  }
+  h1, h2, h3 {
+    font-family: 'Space Grotesk', 'Inter', sans-serif;
+    margin: 0;
+  }
+  a { text-decoration: none; color: inherit; }
+  .container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 28px 0;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+  .logo { font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 20px; }
+  nav { display: flex; gap: 28px; font-size: 15px; }
+  nav a { color: var(--muted); transition: color .15s; }
+  nav a:hover { color: var(--accent); }
+
+  .hero {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 48px;
+    align-items: center;
+    padding: 56px 0 88px;
+  }
+  .hero-text { flex: 999 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 22px; }
+  .eyebrow {
+    display: inline-flex;
+    align-self: flex-start;
+    padding: 6px 14px;
+    border-radius: 999px;
+    background: var(--card);
+    border: 1px solid var(--border2);
+    font-size: 13px;
+    letter-spacing: .04em;
+    color: var(--accent);
+  }
+  .hero-text h1 { font-size: 46px; line-height: 1.14; font-weight: 700; color: #F4F7FB; }
+  .hero-text p { font-size: 17px; line-height: 1.6; color: #A9B6C9; max-width: 540px; margin: 0; }
+  .btn-row { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 4px; }
+  .btn-primary, .btn-ghost {
+    font-weight: 600;
+    font-size: 15px;
+    padding: 13px 24px;
+    border-radius: 10px;
+    display: inline-block;
+    border: none;
+    cursor: pointer;
+    transition: opacity .15s, border-color .15s, color .15s;
+  }
+  .btn-primary { background: var(--accent); color: #0B1120; }
+  .btn-primary:hover { opacity: .88; }
+  .btn-ghost { border: 1px solid #2A3A56; color: #D7DEE9; font-weight: 500; background: transparent; }
+  .btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
+  .meta-line { font-size: 13px; color: var(--muted2); margin-top: 4px; }
+
+  .stat-grid {
+    flex: 1 1 280px;
+    min-width: 260px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+  .stat-card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 22px; }
+  .stat-num { font-family: 'Space Grotesk', sans-serif; font-size: 30px; font-weight: 700; color: var(--accent); }
+  .stat-label { font-size: 13px; color: var(--muted); margin-top: 6px; }
+
+  section { padding: 48px 0; }
+  .section-head { display: flex; flex-direction: column; gap: 10px; margin-bottom: 32px; }
+  .section-tag { font-size: 13px; letter-spacing: .04em; color: var(--accent); }
+  .section-head h2 { font-size: 30px; color: #F4F7FB; }
+  .section-head p { font-size: 15px; color: var(--muted); max-width: 600px; margin: 0; }
+
+  .case-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+  .case-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    min-width: 0;
+  }
+  .case-card-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+  .case-card h3 { font-size: 21px; color: #F4F7FB; }
+  .tag-pill {
+    font-size: 12px; background: var(--bg); border: 1px solid var(--border2);
+    padding: 4px 10px; border-radius: 999px; color: var(--muted); white-space: nowrap;
+  }
+  .case-card p.desc { font-size: 14.5px; line-height: 1.6; color: #A9B6C9; margin: 0; }
+  .sev-bar-label { font-size: 12px; color: var(--muted2); }
+  .sev-bar { display: flex; height: 10px; border-radius: 6px; overflow: hidden; width: 100%; margin-top: 6px; }
+  .sev-legend { display: flex; gap: 14px; font-size: 12px; color: var(--muted); margin-top: 6px; }
+  .case-card ul { margin: 0; padding-left: 18px; font-size: 14px; color: #A9B6C9; line-height: 1.7; }
+  .case-link { font-size: 14px; font-weight: 600; color: var(--accent); margin-top: 4px; display: inline-block; }
+  .case-link:hover { text-decoration: underline; }
+
+  .service-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+  .service-card {
+    background: var(--card2); border: 1px solid var(--border); border-radius: 14px;
+    padding: 26px; display: flex; flex-direction: column; gap: 10px;
+  }
+  .service-card h3 { font-size: 17px; color: #F4F7FB; }
+  .service-card p { font-size: 14px; color: var(--muted); line-height: 1.6; margin: 0; }
+
+  .contact-box {
+    background: var(--card); border: 1px solid var(--border); border-radius: 20px;
+    padding: 48px; display: flex; flex-wrap: wrap; gap: 28px; justify-content: space-between; align-items: center;
+  }
+  .contact-box h2 { font-size: 26px; color: #F4F7FB; }
+  .contact-box p { font-size: 14.5px; color: var(--muted); max-width: 480px; margin: 8px 0 0; }
+  .contact-actions { display: flex; gap: 14px; flex-wrap: wrap; }
+
+  footer { text-align: center; font-size: 13px; color: #4C5872; padding: 40px 0 24px; }
+
+  @media (max-width: 760px) {
+    .case-grid, .service-grid { grid-template-columns: 1fr; }
+    .hero-text h1 { font-size: 34px; }
+    nav { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header>
+    <div class="logo">Muhammad Moiz Naqi</div>
+    <nav>
+      <a href="#work">Case Studies</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div class="hero-text">
+      <div class="eyebrow">QA & TEST AUTOMATION</div>
+      <h1>I break AI agents<br>before your users do.</h1>
+      <p>Software QA specialist focused on conversational AI and voice agents — WhatsApp & Messenger chatbots, and Telnyx/Twilio-style IVR systems. I run structured audits and build automated regression suites that catch the bugs that make it to production.</p>
+      <div class="btn-row">
+        <a href="https://github.com/Muhammad-MoizNaqi/ai-agent-qa-portfolio" class="btn-primary" target="_blank" rel="noopener">View GitHub Portfolio →</a>
+        <a href="#contact" class="btn-ghost">Hire me on Upwork</a>
+      </div>
+      <div class="meta-line">WhatsApp &nbsp;&bull;&nbsp; Messenger &nbsp;&bull;&nbsp; Telnyx Voice &nbsp;&bull;&nbsp; Python / pytest</div>
+    </div>
+    <div class="stat-grid">
+      <div class="stat-card"><div class="stat-num">115+</div><div class="stat-label">structured test cases across 2 checklists</div></div>
+      <div class="stat-card"><div class="stat-num">9</div><div class="stat-label">real bugs found & documented with fixes</div></div>
+      <div class="stat-card"><div class="stat-num">13/13</div><div class="stat-label">automated tests passing in CI-ready suites</div></div>
+      <div class="stat-card"><div class="stat-num">2</div><div class="stat-label">channels covered: text chat & voice calls</div></div>
+    </div>
+  </div>
+
+  <section id="work">
+    <div class="section-head">
+      <div class="section-tag">CASE STUDIES</div>
+      <h2>Two self-initiated QA audits</h2>
+      <p>Both use mocked/sandbox agents — no real client or proprietary data — built to show exactly how I test and what I deliver.</p>
+    </div>
+    <div class="case-grid">
+
+      <div class="case-card">
+        <div class="case-card-head">
+          <h3>WhatsApp Chatbot QA</h3>
+          <div class="tag-pill">Text / Chat</div>
+        </div>
+        <p class="desc">A full audit of a sandbox WhatsApp order-taking bot: 62 checklist items tested, 6 bugs found — including a context-loss bug that silently empties the cart and a hallucinated delivery time.</p>
+        <div>
+          <div class="sev-bar-label">Bug severity breakdown</div>
+          <div class="sev-bar">
+            <div style="width: 33%; background: var(--red);"></div>
+            <div style="width: 50%; background: var(--amber);"></div>
+            <div style="width: 17%; background: var(--gray);"></div>
+          </div>
+          <div class="sev-legend"><span>&#9679; P1 &times; 2</span><span>&#9679; P2 &times; 3</span><span>&#9679; P3 &times; 1</span></div>
+        </div>
+        <ul>
+          <li>80+ item reusable conversational AI checklist</li>
+          <li>Filled QA audit report with repro steps & fixes</li>
+          <li>Automated pytest suite — 6 pass, 2 xfail (catches both P1 bugs)</li>
+        </ul>
+        <a class="case-link" href="https://github.com/Muhammad-MoizNaqi/ai-agent-qa-portfolio/tree/main/whatsapp-chatbot-qa" target="_blank" rel="noopener">View project on GitHub →</a>
+      </div>
+
+      <div class="case-card">
+        <div class="case-card-head">
+          <h3>Voice / Telnyx IVR QA</h3>
+          <div class="tag-pill">Voice / Calls</div>
+        </div>
+        <p class="desc">A simulated Telnyx Call Control audit of an appointment-booking IVR: 38 checklist items tested, 5 bugs found — including barge-in that never interrupts speech and a transfer that silently drops the caller.</p>
+        <div>
+          <div class="sev-bar-label">Bug severity breakdown</div>
+          <div class="sev-bar">
+            <div style="width: 40%; background: var(--red);"></div>
+            <div style="width: 40%; background: var(--amber);"></div>
+            <div style="width: 20%; background: var(--gray);"></div>
+          </div>
+          <div class="sev-legend"><span>&#9679; P1 &times; 2</span><span>&#9679; P2 &times; 2</span><span>&#9679; P3 &times; 1</span></div>
+        </div>
+        <ul>
+          <li>35+ item voice/telephony-specific checklist</li>
+          <li>Filled audit report using simulated call-control events</li>
+          <li>Automated suite — 7 pass, 4 xfail (catches all 4 bugs)</li>
+        </ul>
+        <a class="case-link" href="https://github.com/Muhammad-MoizNaqi/ai-agent-qa-portfolio/tree/main/voice-call-ivr-qa" target="_blank" rel="noopener">View project on GitHub →</a>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="section-head">
+      <div class="section-tag">SERVICES</div>
+      <h2>How I can help your project</h2>
+    </div>
+    <div class="service-grid">
+      <div class="service-card">
+        <h3>AI Agent Conversation Audit</h3>
+        <p>Run your chatbot through 80+ structured edge cases and get a severity-ranked bug report with repro steps.</p>
+      </div>
+      <div class="service-card">
+        <h3>Pre-Launch Voicebot QA Pass</h3>
+        <p>Focused audit of call-control logic — interruption handling, DTMF, escalation — before you go live.</p>
+      </div>
+      <div class="service-card">
+        <h3>Multi-Channel Regression Testing</h3>
+        <p>Automated pytest suites covering your WhatsApp / Messenger / Telnyx integration points.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="contact-box">
+      <div>
+        <h2>Need your AI agent tested before launch?</h2>
+        <p>Available for freelance QA and test-automation work on Upwork — chat bots, voice agents, and multi-channel integrations.</p>
+      </div>
+      <div class="contact-actions">
+        <a href="https://github.com/Muhammad-MoizNaqi/ai-agent-qa-portfolio" class="btn-primary" target="_blank" rel="noopener">GitHub Portfolio</a>
+        <a href="mailto:your-email@example.com" class="btn-ghost">Email Me</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>Mocked/sandbox data throughout — no real client or production system represented.</footer>
+
+</div>
+</body>
+</html>
